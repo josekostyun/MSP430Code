@@ -1,0 +1,14 @@
+# CCS build folders
+/Debug/
+/Release/
+
+/.metadata/
+/.settings/
+
+# TI compilation database
+*.launch
+*.ccxml
+
+# Backup files
+*.bak
+*.tmp
